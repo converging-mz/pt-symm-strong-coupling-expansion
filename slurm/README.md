@@ -24,7 +24,7 @@ sbatch slurm/build_family_cache_cpu.sbatch
 
 Optional environment overrides: `BUCKET_COUNT` (default `128`), `WORKERS` (default `128`), `CHUNKS_PER_WORKER` (default `8`), and `PYTHON_BIN` (default `python3`). Wait for Step 1 to finish before starting Step 2.
 
-### Step 2: Evaluate Symbolic-$D$ Lattice Sums and Merge
+### Step 2: Evaluate Symbolic-$`D`$ Lattice Sums and Merge
 
 Keep the same `ORDER` and `BUCKET_DIR` from Step 1:
 

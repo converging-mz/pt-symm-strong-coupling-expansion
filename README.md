@@ -1,13 +1,13 @@
 # Strong-Coupling Graphical Expansion in Arbitrary Dimension $D$
 
-Automated strong-coupling graphical expansion for **massless $\mathcal{PT}$-symmetric $i\phi^3$ quantum field theory** on a $D$-dimensional hypercubic lattice, computing the connected coincident-point Green's functions $G_1(x)$, $G_2(x,x)$, and $G_3(x,x,x)$ at **arbitrary order $n$** and **arbitrary spacetime dimension $D$** with symbolic vertex numbers $L_k$. Companion code, documentation, and ninth-order expansion data for C. M. Bender, S. P. Klevansky, and M. Zhu, *High-order strong-coupling analysis of $i\phi^3$ quantum field theory* (2026), extending C. M. Bender and S. P. Klevansky, *J. Phys. A: Math. Theor.* **59**, 20LT01 (2026).
+Automated strong-coupling graphical expansion for **massless 𝓟𝓣-symmetric $`i\phi^3`$ quantum field theory** on a $D$-dimensional hypercubic lattice, computing the connected coincident-point Green's functions $`G_1(x)`$, $`G_2(x,x)`$, and $`G_3(x,x,x)`$ at **arbitrary order $n$** and **arbitrary spacetime dimension $D$** with symbolic vertex numbers $`L_k`$. Companion code, documentation, and ninth-order expansion data for C. M. Bender, S. P. Klevansky, and M. Zhu, *High-order strong-coupling analysis of $`i\phi^3`$ quantum field theory* (2026), extending C. M. Bender and S. P. Klevansky, *J. Phys. A: Math. Theor.* **59**, 20LT01 (2026).
 
 ## Documentation Guide
 
-- **[Algebraic Formulation](docs/algebraic_formulation.md)**: Reformulation of the massless $\mathcal{PT}$-symmetric strong-coupling graphical rules as $(e, A)$ with pinned and unpinned vertices, discrete Laplacian, symmetry numbers, lattice sums, and exact Airy vertex recursion.
-- **[Automated Algorithm](docs/algorithm.md)**: Two-stage dimension-independent pipeline combining connected vacuum-graph enumeration and branch-and-bound canonicalization (Stage I) with direct symbolic-$D$ displacement reduction, unpinned vertex elimination, and set-partition axis counting (Stage II), plus reference graph counts through $n = 9$.
+- **[Algebraic Formulation](docs/algebraic_formulation.md)**: Reformulation of the massless 𝒫𝒯-symmetric strong-coupling graphical rules as $(e, A)$ with pinned and unpinned vertices, discrete Laplacian, symmetry numbers, lattice sums, and exact Airy vertex recursion.
+- **[Automated Algorithm](docs/algorithm.md)**: Two-stage dimension-independent pipeline combining connected vacuum-graph enumeration and branch-and-bound canonicalization (Stage I) with direct symbolic-$`D`$ displacement reduction, unpinned vertex elimination, and set-partition axis counting (Stage II), plus reference graph counts through $n = 9$.
 - **[Source Code Reference](src/README.md)**: Python 3.10+ module map, entry points, and local usage with zero external dependencies.
-- **[Expansion Data and Notation](data/README.md)**: Precomputed massless expansions of $G_1, G_2, G_3$ through ninth order ($n = 0, \dots, 9$) for arbitrary $D$ and fixed $D = 1, \dots, 8$, notation dictionary, and JSON schemas.
+- **[Expansion Data and Notation](data/README.md)**: Precomputed massless expansions of $`G_1, G_2, G_3`$ through ninth order ($`n = 0, \dots, 9`$) for arbitrary $D$ and fixed $`D = 1, \dots, 8`$, notation dictionary, and JSON schemas.
 - **[Distributed Execution on SLURM](slurm/README.md)**: Combinatorial rank-sharding, heavy-first cost-weighted chunking, lock-free dynamic work-stealing, and cluster batch scripts.
 
 ## Repository Structure
@@ -45,7 +45,7 @@ Requires only the Python 3.10+ standard library. Run the validation suite from t
 python3 src/validate_all.py
 ```
 
-Compute a symbolic-$D$ expansion coefficient directly in Python, for example $G_3^{(1)}(D; \{L_k\})$:
+Compute a symbolic-$`D`$ expansion coefficient directly in Python, for example $`G_3^{(1)}(D; \{L_k\})`$:
 
 ```bash
 PYTHONPATH=src python3 - <<'PY'

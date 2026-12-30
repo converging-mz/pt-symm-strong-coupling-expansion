@@ -10,12 +10,12 @@ All modules in `src/` use only the Python 3.10+ standard library. For the mathem
 | [`direct_symbolic_d.py`](direct_symbolic_d.py) | `compute_symbolic_d_order`, `evaluate_families_symbolic_d`, `lattice_polynomial_for_shape`, `partition_count_polynomial` | Stage II: symbolic displacement algebra, unpinned 1- and 2-neighbor vertex elimination, and set-partition axis counting in $\mathbb{Q}[D]$. |
 | [`qpoly.py`](qpoly.py) | `QPoly`, `QPoly.falling_factorial`, `QPoly.evaluate`, `QPoly.to_sparse_power_basis`, `QPoly.from_sparse_power_basis` | Immutable exact univariate rational polynomials over $\mathbb{Q}[D]$ built on `fractions.Fraction`. |
 | [`hpc_shardlog_runner.py`](hpc_shardlog_runner.py) | `build-cache`, `prepare-chunks`, `run-worker`, `merge-shards` | Four-stage distributed SLURM CLI; see [slurm/README.md](../slurm/README.md). |
-| [`validate_all.py`](validate_all.py) | `main` | End-to-end verification: live recomputation for $n = 0 \dots 4$, degree bounds and $D = 0$ vanishing for $n = 0 \dots 9$, all $240$ fixed-$D$ specializations for $D = 1 \dots 8$, and the massless Dyson-Schwinger identity $G_2(x,x) + G_1(x)^2 = 0$. |
-| [`extrapolation.py`](extrapolation.py) | `airy_real_cumulants`, `evaluate_energy_derivative_series` | Optional helper to compute the Airy cumulants $L_k$ via the Riccati recursion and substitute them into the stored symbolic-$D$ expansions. |
+| [`validate_all.py`](validate_all.py) | `main` | End-to-end verification: live recomputation for $`n = 0 \dots 4`$, degree bounds and $D = 0$ vanishing for $`n = 0 \dots 9`$, all $240$ fixed-$`D`$ specializations for $`D = 1 \dots 8`$, and the massless Dyson-Schwinger identity $`G_2(x,x) + G_1(x)^2 = 0`$. |
+| [`extrapolation.py`](extrapolation.py) | `airy_real_cumulants`, `evaluate_energy_derivative_series` | Optional helper to compute the Airy cumulants $`L_k`$ via the Riccati recursion and substitute them into the stored symbolic-$`D`$ expansions. |
 
 ## Local Usage
 
-Compute an exact symbolic-$D$ expansion coefficient from the repository root (`target_i` is $j \in \{1, 2, 3\}$ and `order` is the internal-line count $n$):
+Compute an exact symbolic-$`D`$ expansion coefficient from the repository root (`target_i` is $`j \in \{1, 2, 3\}`$ and `order` is the internal-line count $n$):
 
 ```bash
 PYTHONPATH=src python3 - <<'PY'
