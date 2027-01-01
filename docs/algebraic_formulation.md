@@ -4,7 +4,7 @@ This document defines the exact lattice model, algebraic graph encoding, and nor
 
 ## 1. Lattice Model and Local Vertex Numbers
 
-Consider the massless ($m = 0$) 𝒫𝒯-symmetric cubic scalar field theory $`\mathcal{L} = \frac{1}{2}(\nabla\phi)^2 + \frac{1}{3}ig\phi^3`$ regulated on a $D$-dimensional hypercubic lattice $`a\mathbb{Z}^D`$ of spacing $a$. In the strong-coupling expansion of Bender and Klevansky (*J. Phys. A: Math. Theor.* **59**, 20LT01, 2026), each graph is built from two local ingredients:
+Consider the massless ($m = 0$) 𝒫𝒯-symmetric cubic scalar field theory $`\mathcal{L} = \frac{1}{2}(\nabla\phi)^2 + \frac{1}{3}ig\phi^3`$ regulated on a $D$-dimensional hypercubic lattice $`a\mathbb{Z}^D`$ of spacing $a$. In the strong-coupling expansion of Bender and Klevansky ([*J. Phys. A: Math. Theor.* **59**, 20LT01, 2026](https://doi.org/10.1088/1751-8121/ae6a4e)), each graph is built from two local ingredients:
 
 1. **Vertex amplitudes.** Each $k$-point vertex carries amplitude
 

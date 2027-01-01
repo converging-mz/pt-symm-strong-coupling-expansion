@@ -1,6 +1,6 @@
 # Strong-Coupling Graphical Expansion in Arbitrary Dimension $D$
 
-Automated strong-coupling graphical expansion for **massless 𝓟𝓣-symmetric $`i\phi^3`$ quantum field theory** on a $D$-dimensional hypercubic lattice, computing the connected coincident-point Green's functions $`G_1(x)`$, $`G_2(x,x)`$, and $`G_3(x,x,x)`$ at **arbitrary order $n$** and **arbitrary spacetime dimension $D$** with symbolic vertex numbers $`L_k`$. Companion code, documentation, and ninth-order expansion data for C. M. Bender, S. P. Klevansky, and M. Zhu, [*High-order strong-coupling analysis of $`i\phi^3`$ quantum field theory*](https://arxiv.org/abs/2612.48048) (arXiv:2612.48048, 2026), extending C. M. Bender and S. P. Klevansky, *J. Phys. A: Math. Theor.* **59**, 20LT01 (2026).
+Automated strong-coupling graphical expansion for **massless 𝓟𝓣-symmetric $`i\phi^3`$ quantum field theory** on a $D$-dimensional hypercubic lattice, computing the connected coincident-point Green's functions $`G_1(x)`$, $`G_2(x,x)`$, and $`G_3(x,x,x)`$ at **arbitrary order $n$** and **arbitrary spacetime dimension $D$** with symbolic vertex numbers $`L_k`$. Companion code, documentation, and ninth-order expansion data for C. M. Bender, S. P. Klevansky, and M. Zhu, [*High-order strong-coupling analysis of $`i\phi^3`$ quantum field theory*](https://arxiv.org/abs/2612.48048) (arXiv:2612.48048, 2026), extending C. M. Bender and S. P. Klevansky, [*J. Phys. A: Math. Theor.* **59**, 20LT01 (2026)](https://doi.org/10.1088/1751-8121/ae6a4e).
 
 ## Documentation Guide
 
@@ -59,7 +59,7 @@ PY
 
 ## Citation
 
-If you use this code or expansion data in your work, please cite:
+If you use this code, documentation, or expansion data in your work, please cite both our paper and the original strong-coupling graphical formalism paper by Bender and Klevansky:
 
 ```bibtex
 @article{bender2026high,
@@ -67,5 +67,16 @@ If you use this code or expansion data in your work, please cite:
   author={Bender, Carl M. and Klevansky, S. P. and Zhu, Minhui},
   journal={arXiv preprint arXiv:2612.48048},
   year={2026}
+}
+
+@article{bender2026strong,
+  title={Strong-coupling series for $\mathcal{PT}$-symmetric quantum field theory},
+  author={Bender, Carl M. and Klevansky, S. P.},
+  journal={Journal of Physics A: Mathematical and Theoretical},
+  volume={59},
+  number={20},
+  pages={20LT01},
+  year={2026},
+  publisher={IOP Publishing}
 }
 ```
