@@ -67,7 +67,7 @@ Vertices with $`e_v > 0`$ are *pinned* at $`\mathbf{0} \in \mathbb{Z}^D`$, and v
 
 ## 4. Exact Identities and Ground-State Energy Derivative
 
-Substituting $`G_1`$, $`G_2`$, and $`G_3`$ into Eq. (3) of Bender, Klevansky, and Zhu (2026) gives the ground-state energy derivative:
+Substituting $`G_1`$, $`G_2`$, and $`G_3`$ into Eq. (3) of Bender, Klevansky, and Zhu ([arXiv:2612.48048](https://arxiv.org/abs/2612.48048), 2026) gives the ground-state energy derivative:
 
 ```math
 3g\frac{dE}{dg} = ig\bigl[G_1^3(x) + 3G_1(x)G_2(x,x) + G_3(x,x,x)\bigr] = a^{-D}\sum_{n=0}^{\infty} c_n(D)\,\xi_D^n, \qquad c_0(D) = 1.

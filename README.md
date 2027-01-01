@@ -1,6 +1,6 @@
 # Strong-Coupling Graphical Expansion in Arbitrary Dimension $D$
 
-Automated strong-coupling graphical expansion for **massless 𝓟𝓣-symmetric $`i\phi^3`$ quantum field theory** on a $D$-dimensional hypercubic lattice, computing the connected coincident-point Green's functions $`G_1(x)`$, $`G_2(x,x)`$, and $`G_3(x,x,x)`$ at **arbitrary order $n$** and **arbitrary spacetime dimension $D$** with symbolic vertex numbers $`L_k`$. Companion code, documentation, and ninth-order expansion data for C. M. Bender, S. P. Klevansky, and M. Zhu, *High-order strong-coupling analysis of $`i\phi^3`$ quantum field theory* (2026), extending C. M. Bender and S. P. Klevansky, *J. Phys. A: Math. Theor.* **59**, 20LT01 (2026).
+Automated strong-coupling graphical expansion for **massless 𝓟𝓣-symmetric $`i\phi^3`$ quantum field theory** on a $D$-dimensional hypercubic lattice, computing the connected coincident-point Green's functions $`G_1(x)`$, $`G_2(x,x)`$, and $`G_3(x,x,x)`$ at **arbitrary order $n$** and **arbitrary spacetime dimension $D$** with symbolic vertex numbers $`L_k`$. Companion code, documentation, and ninth-order expansion data for C. M. Bender, S. P. Klevansky, and M. Zhu, [*High-order strong-coupling analysis of $`i\phi^3`$ quantum field theory*](https://arxiv.org/abs/2612.48048) (arXiv:2612.48048, 2026), extending C. M. Bender and S. P. Klevansky, *J. Phys. A: Math. Theor.* **59**, 20LT01 (2026).
 
 ## Documentation Guide
 
@@ -55,4 +55,17 @@ terms, meta = compute_symbolic_d_order(target_i=3, order=1)
 for degrees, poly in sorted(terms.items()):
     print(f"L_{degrees}: power_basis={poly.to_sparse_power_basis()}, at D=3 -> {poly.evaluate(3)}")
 PY
+```
+
+## Citation
+
+If you use this code or expansion data in your work, please cite:
+
+```bibtex
+@article{bender2026high,
+  title={High-order strong-coupling analysis of $i\phi^3$ quantum field theory},
+  author={Bender, Carl M. and Klevansky, S. P. and Zhu, Minhui},
+  journal={arXiv preprint arXiv:2612.48048},
+  year={2026}
+}
 ```

@@ -14,7 +14,7 @@ The files in `data/` store the precomputed massless ($m = 0$) strong-coupling ex
 
 ## Notation Dictionary
 
-On a $D$-dimensional hypercubic lattice of spacing $a$ and coupling $g$, the expansions follow the conventions of C. M. Bender, S. P. Klevansky, and M. Zhu (2026):
+On a $D$-dimensional hypercubic lattice of spacing $a$ and coupling $g$, the expansions follow the conventions of C. M. Bender, S. P. Klevansky, and M. Zhu ([arXiv:2612.48048](https://arxiv.org/abs/2612.48048), 2026):
 
 $$G_j(x, \dots, x) = z^j \sum_{n=0}^{9} G_j^{(n)}\bigl(D; \{L_k\}\bigr)\,\xi_D^n + \mathcal{O}(\xi_D^{10}), \qquad j \in \{1, 2, 3\},$$
 
