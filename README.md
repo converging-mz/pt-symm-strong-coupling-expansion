@@ -59,7 +59,7 @@ PY
 
 ## Citation
 
-If you use this code or data, please cite both of the following papers:
+If you use the code or data, or find anything here useful, please cite both of the following papers:
 
 ```bibtex
 @article{bender2026high,
