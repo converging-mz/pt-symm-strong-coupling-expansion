@@ -59,7 +59,7 @@ PY
 
 ## Citation
 
-If you use this code, documentation, or expansion data in your work, please cite both our paper and the original strong-coupling graphical formalism paper by Bender and Klevansky:
+If you use this code or data, please cite both of the following papers:
 
 ```bibtex
 @article{bender2026high,
